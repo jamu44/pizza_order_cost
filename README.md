@@ -1,4 +1,4 @@
-<!-- # Pizza Cost Calculator
+# Pizza Cost Calculator
 #
 # Description:
 # This program calculates the total cost of a pizza order based on
@@ -28,4 +28,4 @@
 # Size: large
 # Toppings: 3
 # Distance: 7 miles
-# Total cost: $22 -->
+# Total cost: $22
